@@ -19,6 +19,8 @@ host|Host organization| string | TI, FIRST | Public
 establishment|Date (ISO 8601) when CERT established|  string |TI, FIRST| Public
 phonenumbers| Tag, Number E.164 format, TZ, TZ DST, Number details (junk?), Visibility | array of dict| TI | Public / Private via visibility
 enckeys| Tag, Method, KeyID, Visibility | array of dict | TI | Public / Private via visibility
+operatinghours | Day in week with period | dict of dicts  (hours include TZ) (like Monday -> {'from'->"08:00+1",'to'->09:00"})  | TI | Public
+
 
 
 Global membership field name (foreseen) | Description | format | field name origin|Public

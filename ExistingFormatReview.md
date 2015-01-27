@@ -9,7 +9,8 @@ postaladdress|Complete address | string | TI | Public
 countrycode |ISO 3166-1 alpha-3 code| string | TI, FIRST, OAS | Public
 postalcountry |Postal country name if diff than countrycode | string | TI (set but not used?) | Public 
 additionalcountrycode |ISO 3166-1 alpha-3 code| array of strings |TI | Public 
-website|URL in RFC3986 format| string | TI (field:Contact), FIRST, OAS | Public 
+website|URL in RFC3986 format| string | TI (field:Contact), FIRST, OAS | Public
+email| email address (RFC5322 format)  | string | TI, FIRST, OAS | Public (FIRST) Public/Private/Restricted (TI)
 mandate|Official or None| string | ENISA | Public
 host|Host organization| string | TI, FIRST | Public
 establishment|Date (ISO 8601) when CERT established|  string |TI, FIRST| Public

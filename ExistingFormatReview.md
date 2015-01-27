@@ -21,8 +21,6 @@ phonenumbers| Tag, Number E.164 format, TZ, TZ DST, Number details (junk?), Visi
 enckeys| Tag, Method, KeyID, Visibility | array of dict | TI | Public / Private via visibility
 operatinghours | Day in week with period | dict of dicts  (hours include TZ) (like Monday -> {'from'->"08:00+1",'to'->09:00"})  | TI | Public
 
-
-
 Global membership field name (foreseen) | Description | format | field name origin|Public
 -----------------------------|-------------|--------|------------------|------
 tistatus|Listed, Accredited, Certified| string | TI | Public
@@ -31,6 +29,9 @@ certtype| National, Governmental, Private, Research, Sector | string | ENISA, TI
 firstmembertype|Full (FIRST Member)|  FIRST | Public
 tiencmailinglist|Email, Encryption method (PGP, x509), Encryption KeyID | dict | TI | Private
 tiunencmailinglist|Email, Activated | dict | TI | Public
+tibillingpostaladdress|Postal address of Billing | string | TI | Private
+tibillingpostalcountry|Postal country of Billing | string | TI | Private
+tibillingvatnumber|VAT number of billing| string | TI | Private
 
 Global source field name (foreseen) | Description | format | field name origin |Public
 ------------------------------------|-------------|--------|-------------------|------

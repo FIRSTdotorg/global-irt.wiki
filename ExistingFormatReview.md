@@ -14,6 +14,8 @@ email| email address (RFC5322 format)  | string | TI, FIRST, OAS | Public (FIRST
 mandate|Official or None| string | ENISA | Public
 host|Host organization| string | TI, FIRST | Public
 establishment|Date (ISO 8601) when CERT established|  string |TI, FIRST| Public
+phonenumbers| Tag, Number E.164 format, TZ, TZ DST, Number details (junk?), Visibility | array of dict| TI | Public / Private via visibility
+enckeys| Tag, Method, KeyID, Visibility | array of dict | TI | Public / Private via visibility
 
 Global membership field name (foreseen) | Description | format | field name origin|Public
 -----------------------------|-------------|--------|------------------|------

@@ -26,7 +26,7 @@ In processes automating incident handling, a contact lookup for a specific CSIRT
 
 ## List of known types
 
-The machine readable list can be found in [latest.txt](https://github.com/FIRSTdotorg/global-irt/blob/master/cert-types/latest.txt). For convenience, we list them here as well.
+The most current version and also machine readable list can be found in [latest.txt](https://github.com/FIRSTdotorg/global-irt/blob/master/cert-types/latest.txt). For convenience, we list them here as well.
 Note that case (upper/lower-case) of the identifier is irrelevant.
 
 | identifier     |Description

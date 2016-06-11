@@ -14,7 +14,7 @@ A team can be located in different host organisations and have varying mandates 
 
 ## Change process of this document
 This document is hosted on github. Github allows us to create [pull requests](https://help.github.com/articles/using-pull-requests/). Different pull requests get merged together to create a new version of this document. The maintainers of this document will accept pull requests (with some possible discussion) via github and create a new version.
-The latest version of the list of known CSIRT/CERT types shall be on [latest.txt](/FIRSTdotorg/global-irt/blob/master/cert-types/latest.txt/cert-types/latest.txt). Archived versions shall be in the archive/ folder and given a timestamp.
+The latest version of the list of known CSIRT/CERT types shall be on [latest.txt](https://github.com/FIRSTdotorg/global-irt/blob/master/cert-types/latest.txt). Archived versions shall be in the archive/ folder and given a timestamp.
 
 Since this page is a wiki, anyone with group permissions may edit it as well.
 Please do *not forget* to increase the version number after an update to the list of CSIRT types.
@@ -26,7 +26,7 @@ In processes automating incident handling, a contact lookup for a specific CSIRT
 
 ## List of known types
 
-The machine readable list can be found in [latest.txt](/FIRSTdotorg/global-irt/blob/master/cert-types/latest.txt/cert-types/latest.txt). For convenience, we list them here as well.
+The machine readable list can be found in [latest.txt](https://github.com/FIRSTdotorg/global-irt/blob/master/cert-types/latest.txt). For convenience, we list them here as well.
 Note that case (upper/lower-case) of the identifier is irrelevant.
 
 | identifier     |Description

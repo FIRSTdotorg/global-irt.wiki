@@ -1,7 +1,7 @@
 # Registry of known CSIRT/CERT types
 
 version: 1.0
-Authors: L. Aaron Kaplan <kaplan@first.org>, 
+Authors: L. Aaron Kaplan <kaplan@first.org>, Thomas Schreck 
 
 
 ## Overview
@@ -29,13 +29,13 @@ In processes automating incident handling, a contact lookup for a specific CSIRT
 The machine readable list can be found in [latest.txt](cert-types/latest.txt). For convenience, we list them here as well.
 Note that case (upper/lower-case) of the identifier is irrelevant.
 
-  identifier       Description
-  --------------  ----------------------------------------------------------------
-  NREN            academic CSIRT, national research and education network ("NREN")
-  PSIRT           Product CSIRT
-  national        CSIRT with national responsibility
-  sector          Sector CISRT (for example Energy sector or other critical infrastructures
-  government      Government CSIRT
-  enterprise      Internal CSIRT to an enterprise dealing with the IT security internally
-  as a service    CSIRT as a service
+identifier      Description
+--------------- ----------------------------------------------------------------
+NREN            academic CSIRT, national research and education network ("NREN")
+PSIRT           Product CSIRT
+national        CSIRT with national responsibility
+sector          Sector CISRT (for example Energy sector or other critical infrastructures
+government      Government CSIRT
+enterprise      Internal CSIRT to an enterprise dealing with the IT security internally
+as a service    CSIRT as a service
 

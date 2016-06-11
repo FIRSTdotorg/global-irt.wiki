@@ -39,5 +39,5 @@ Note that case (upper/lower-case) of the identifier is irrelevant.
 |enterprise      |Internal CSIRT to an enterprise dealing with the IT security internally
 |as a service    |CSIRT as a service
 |PIRT            |Privacy Incident Response Team
-|publicly funded |CSIRT where primarily funding is public
+
 

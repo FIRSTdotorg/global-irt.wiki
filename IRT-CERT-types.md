@@ -26,57 +26,57 @@ Please do *not forget* to increase the version number after an update to the lis
 In processes automating incident handling, a contact lookup for a specific IRT might be required. Based on the **type of the IRT**, an incident might be sensibly reported to a specific IRT or not. However, as of the time of this writing, there was no registry of known enumerations of IRT types.
 
 
-## List of known types
+# Typology
 
 The most current version and also machine readable list can be found in [latest.json](https://github.com/FIRSTdotorg/global-irt/blob/master/cert-types/latest.json).  Please only update the list of known types there.
 
-#CSIRT
+##CSIRT
 Computer Security Incident Response Team is responsible for operational environments.
 
-##National
+###National
 A national Security Incident Response team is in charge to handle incidents affecting the vast majority of the citizens.
 
-##Governance
+###Governance
 Government SIRT is responsible for the government network.
 
-##NREN
+###NREN
 National Research and education network. Also often called "academic CSIRTs".
 
-##Sector
+###Sector
 A sector CSIRT. Often for critical infrastructures. Examples include Energy CSIRTs. 
 
-##Organizational
+###Organizational
 Enterprise Security Incident Response Teams handle incidents affecting or occuring in their organisation.
 
-##Consulting
+###Consulting
 Company which is providing the service to others.
 
-#PSIRT
+##PSIRT
 Product Security Incident Response Team being in charge to handle vulnerabilities and or potential incidents related to products in their responsibility.
 
-##Organizational
+###Organizational
 Enterprise Incident Response teams handle incidents affecting or occuring in their organisation.
 
-##Consulting
+###Consulting
 Company which is providing the service to others.
 
-#PIRT
+##PIRT
 Privacy Incident Response Team handles potential Incidents affecting data privacy of users / customers.
 
-##National
+###National
 A national Privacy Incident Response Team is in charge to handle incidents affecting the vast majority of the citizens.
 
-##Governance
+###Governance
 Government PIRT is responsible for goverment networks.
 
-##NREN
+###NREN
 National Research and education network. 
 
-##Sector
+###Sector
 A sector PIRT. Often for critical infrastructures. 
 
-##Organizational
+###Organizational
 Enterprise Privacy Incident Response teams handle incidents affecting or occuring in their organisation.
 
-##Consulting
+###Consulting
 Company which is providing the service to others.

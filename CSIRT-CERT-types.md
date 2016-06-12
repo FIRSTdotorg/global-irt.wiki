@@ -29,7 +29,7 @@ In processes automating incident handling, a contact lookup for a specific CSIRT
 
 ## List of known types
 
-The most current version and also machine readable list can be found in [latest.json](https://github.com/FIRSTdotorg/global-irt/blob/master/cert-types/latest.json). 
+The most current version and also machine readable list can be found in [latest.json](https://github.com/FIRSTdotorg/global-irt/blob/master/cert-types/latest.json).  Please only update the list of known types there.
 
 #NREN
 National Research and education network. Also often called "academic CERT".

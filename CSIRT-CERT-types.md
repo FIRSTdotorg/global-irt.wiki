@@ -1,7 +1,7 @@
 # Registry of known CSIRT/CERT types
 
-  * version: 1.0
-  * Authors: L. Aaron Kaplan <kaplan@first.org>, Thomas Schreck 
+  * version: 1.1
+  * Authors: L. Aaron Kaplan <kaplan@first.org>, Thomas Schreck, Alexander Jäger
 
 
 ## Overview
@@ -40,4 +40,27 @@ Note that case (upper/lower-case) of the identifier is irrelevant.
 |as a service    |CSIRT as a service
 |PIRT            |Privacy Incident Response Team
 
+#NREN
+- to be done- 
 
+#PSIRT
+Product CERT being in charge to handle vulnerabilities and or potential incidents related to products in their responsibility.
+
+#national
+A national Incident Response team is in charge to handle incidents affecting the vast majority of the citizens.
+
+#sector
+-to be done-
+
+#Government
+-to be done-
+
+#Enterprise
+Enterprise Incident Response teams handle incidents affecting or ocuring in their organisation.
+E.g. Cisco Systems CSIRT
+
+#as a service
+
+#PIRT
+Privacy incident response team handles potential Incidents affecting data privacy of users / customers.
+E.g. Adobe Product Security Incident Response Team, Siemens Product CERT. 
